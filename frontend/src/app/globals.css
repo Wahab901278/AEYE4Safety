@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fbfc;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #f8fbfc;
+    --foreground: #171717;
+  }
+}
+
+body {
+  background: var(--background) !important;
+  color: var(--foreground);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+body {
+  font-family: var(--font-raleway), "Raleway", system-ui, -apple-system,
+    sans-serif;
+}
+
+input,
+textarea,
+select {
+  color: #1f2937 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9ca3af !important;
+}
+
+.font-raleway-normal {
+  font-weight: 400;
+}
+.font-raleway-medium {
+  font-weight: 500;
+}
+.font-raleway-semibold {
+  font-weight: 600;
+}
+.font-raleway-bold {
+  font-weight: 700;
+}
+.font-raleway-extrabold {
+  font-weight: 800;
+}
+.font-raleway-black {
+  font-weight: 900;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.group:hover .gradient-bg {
+  animation-duration: 3s !important;
+}
+
+.gradient-bg {
+  animation: gradientShift 8s ease infinite;
+}
